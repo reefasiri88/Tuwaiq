@@ -1,0 +1,183 @@
+.about-page {
+  color: #fff;
+  min-height: 100vh;
+  background: #0a0015;
+  font-family: "Cairo", sans-serif;
+}
+
+/* ====== الهيرو ====== */
+.about-hero {
+  position: relative;
+  height: 70vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* الخلفية البنفسجية (Gradient مثل الصورة) */
+.hero-gradient {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top, #2d0060 0%, #0a0015 80%);
+  z-index: 0;
+  opacity: 1;
+}
+
+/* طبقة الشبكة Grid */
+.hero-grid {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("../assets/Grid.svg");
+  background-size: cover;
+  opacity: 0.25;
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 800px;
+  padding: 20px;
+}
+
+.hero-content h1 {
+  font-size: 2.8rem;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.hero-content span {
+  color: #b47bff;
+}
+
+.hero-content p {
+  color: #d6c9ff;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/* ====== قسم الفريق ====== */
+.team-section {
+  text-align: center;
+  padding: 80px 40px;
+  background: #0a0015;
+}
+
+.team-section h2 {
+  font-size: 2rem;
+  color: #c9a9ff;
+  margin-bottom: 50px;
+}
+
+/* ====== شبكة البطاقات ====== */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* الليدر */
+.team-card:first-child {
+  grid-column: 1 / span 2;
+  justify-self: center;
+  width: 60%;
+}
+
+/* ====== البطاقة ====== */
+.team-card {
+  max-width: 420px;   
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(180, 130, 255, 0.2);
+  border-radius: 20px;
+  padding: 25px;
+  text-align: center;
+  transition: all 0.4s ease;
+  box-shadow: 0 0 20px rgba(150, 100, 255, 0.1);
+}
+
+.team-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(170, 100, 255, 0.3);
+}
+
+.team-card img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  border: 2px solid rgba(200, 150, 255, 0.3);
+  box-shadow: 0 0 15px rgba(160, 80, 255, 0.25);
+}
+
+
+.team-card h3,
+.team-card .role,
+.team-card .desc {
+  color: #fff;
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  text-align: center;
+  display: block;
+  direction: rtl;
+  unicode-bidi: plaintext;
+  white-space: normal;
+}
+.team-card h3 {
+  line-height: 1.7;   /* يمنع تلاصق السطور */
+  letter-spacing: 0;  /* يلغي تأثير تباعد الخط الجديد */
+}
+
+.team-card .desc {
+  line-height: 2;     /* يخلي النص نظيف ومضبوط */
+}
+
+
+.team-card .position {
+  color: #ffffff;
+  font-size: 0.95rem;
+  margin-bottom: 5px;
+}
+
+.team-card .role {
+  color: #b67aff;
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.team-card .desc {
+  color: #cfc3f8;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* ======== محاذاة النص في يمين الهيرو مثل الصورة ======== */
+.text-right-box {
+  position: absolute;
+  right: 8%;                 /* ← نفس بعد النص في التصميم */
+  top: 50%;                  /* بالنص */
+  transform: translateY(-50%); /* يوسّط المحتوى بالارتفاع */
+  text-align: right;         /* النص يمين */
+  max-width: 550px;          /* نفس عرض صندوق النص */
+  z-index: 5;
+}
+
+.text-right-box h1 {
+  font-size: 3rem;
+  line-height: 1.3;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.text-right-box p {
+  font-size: 1.2rem;
+  color: #d8cbff;
+  line-height: 2;
+}
+

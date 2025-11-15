@@ -1,0 +1,130 @@
+.inspv-container {
+  padding: 60px 20px;
+  background: #000;
+  color: #fff;
+  font-family: "Cairo", sans-serif;
+  min-height: 100vh;
+}
+
+/* ========== HERO ========== */
+.inspv-hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #080013;
+  padding: 40px 50px;
+  border-radius: 20px;
+  margin-bottom: 40px;
+  box-shadow: 0 0 40px rgba(140, 80, 255, 0.15);
+}
+
+.inspv-hero-content h1 {
+  font-size: 34px;
+  line-height: 1.5;
+  font-weight: 700;
+}
+
+.inspv-hero-content span {
+  color: #b28cff;
+}
+
+.inspv-hero-img {
+  width: 350px;
+  object-fit: contain;
+}
+
+/* ========== SUGGESTIONS ========== */
+
+.section-title {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.inspv-suggestions {
+  margin-bottom: 40px;
+}
+
+.inspv-options {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.inspv-option {
+  background: #120826;
+  padding: 15px 20px;
+  border-radius: 14px;
+  border: 1px solid #2e1f55;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 250px;
+  color: #d8ccff;
+  font-size: 15px;
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+}
+
+.icon.purple { background: #9d71ff; }
+.icon.pink   { background: #ff74d2; }
+.icon.blue   { background: #6da3ff; }
+.icon.green  { background: #8df5a5; }
+
+/* ========== BOXES ========== */
+
+.inspv-box {
+  background: #0e0720;
+  padding: 30px;
+  border-radius: 18px;
+  border: 1px solid #2a1c4a;
+  margin-bottom: 40px;
+  box-shadow: 0 0 25px rgba(120, 80, 255, 0.1);
+}
+
+.inspv-desc {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #d5c9ff;
+}
+
+/* ========== LIST ITEMS ========== */
+.inspv-list {
+  margin-top: 20px;
+}
+
+.inspv-item {
+  padding: 12px 15px;
+  border-bottom: 1px solid #2a1d4a;
+  color: #e1d6ff;
+  font-size: 15px;
+}
+
+/* ========== LINKS ========== */
+
+.inspv-links {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.inspv-link {
+  color: #c7b5ff;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.inspv-link:hover {
+  text-shadow: 0 0 10px #b38aff;
+}
+
+.inspv-footer-note {
+  margin-top: 25px;
+  font-size: 14px;
+  color: #bbaaee;
+  line-height: 1.8;
+}

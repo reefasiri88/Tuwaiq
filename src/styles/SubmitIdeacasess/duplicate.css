@@ -1,0 +1,142 @@
+.dup-container {
+  min-height: 100vh;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  font-family: "Cairo", sans-serif;
+  color: #fff;
+}
+
+/* البطاقة */
+.dup-card {
+  width: 90%;
+  max-width: 900px;
+  background: #0a021b;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(150, 90, 255, 0.2);
+}
+
+/* الصورة */
+.dup-header-image {
+  width: 100%;
+  height: 240px;
+  background: url("C:\Users\hp\Desktop\eye-tuwaiq\frontend\src\assets\duplicaticon.png") center/contain no-repeat;
+  margin-bottom: 20px;
+}
+
+/* عنوان */
+.dup-title {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+/* الوصف */
+.dup-subtitle {
+  color: #d3c6ff;
+  font-size: 15px;
+  max-width: 650px;
+  margin: 0 auto 40px;
+}
+
+/* الأعمدة الثلاث */
+.dup-stats {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.dup-stat {
+  background: #12082a;
+  padding: 25px;
+  flex: 1;
+  border-radius: 16px;
+  text-align: center;
+  border: 1px solid #26154a;
+}
+
+/* أيقونات داخل الأعمدة */
+.dup-icon {
+  width: 55px;
+  height: 55px;
+  margin: auto;
+  background-size: cover;
+  margin-bottom: 15px;
+}
+
+.dup-icon.name {
+  background-image: url("C:\Users\hp\Desktop\eye-tuwaiq\frontend\src\assets\texticom.png");
+}
+
+.dup-icon.folder {
+  background-image: url("C:\Users\hp\Desktop\eye-tuwaiq\frontend\src\assets\docicon.png");
+}
+
+.dup-icon.link {
+  background-image: url("C:\Users\hp\Desktop\eye-tuwaiq\frontend\src\assets\linkicon.png");
+}
+
+/* نصوص القيم */
+.dup-value,
+.dup-link {
+  font-size: 16px;
+  margin-top: 8px;
+  color: #e0d6ff;
+}
+
+.dup-link a {
+  color: #a47efc;
+  text-decoration: none;
+}
+
+/* الأزرار */
+.dup-buttons {
+  display: flex;
+  justify-content: center;
+  font-family: "Cairo", sans-serif;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.dup-btn-outline {
+  background: transparent;
+  border: 1px solid #6a52ff;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 10px;
+  min-width: 200px;
+  font-family: "Cairo", sans-serif;
+  transition: 0.3s;
+}
+
+.dup-btn-outline:hover {
+  background: #26154a;
+}
+
+.dup-btn-main {
+  background: linear-gradient(90deg, #7b3ffd, #b08cff);
+  border: none;
+  color: #fff;
+  padding: 12px 30px;
+  border-radius: 10px;
+  min-width: 250px;
+  font-weight: 600;
+  font-family: "Cairo", sans-serif;
+  transition: 0.3s;
+}
+
+.dup-btn-main:hover {
+  opacity: 0.85;
+}
+
+/* الملاحظة */
+.dup-note {
+  font-size: 13px;
+  font-family: "Cairo", sans-serif;
+  color: #aaa2d6;
+  margin-top: 10px;
+}

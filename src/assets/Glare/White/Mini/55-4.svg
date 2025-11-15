@@ -1,0 +1,12 @@
+<svg width="101" height="101" viewBox="0 0 101 101" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g style="mix-blend-mode:color-dodge">
+<rect width="13.4403" height="129.026" transform="translate(0 9.50372) rotate(-45)" fill="black"/>
+<ellipse cx="50.3696" cy="50.3696" rx="6.72013" ry="64.5132" transform="rotate(-45 50.3696 50.3696)" fill="url(#paint0_radial_168_634)"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_168_634" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(50.3696 50.3696) rotate(90) scale(64.5132 6.72013)">
+<stop offset="0.0364583" stop-color="#FFF1E4"/>
+<stop offset="1" stop-color="#3A71FF" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>

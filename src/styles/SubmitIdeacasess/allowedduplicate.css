@@ -1,0 +1,82 @@
+.ad-container {
+  min-height: 100vh;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  font-family: "Cairo", sans-serif;
+  color: #fff;
+}
+
+/* البطاقة الأساسية */
+.ad-card {
+  width: 90%;
+  max-width: 900px;
+  background: #0a021b;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(150, 90, 255, 0.2);
+}
+
+/* صورة الهيدر */
+.ad-header-image {
+  width: 100%;
+  height: 250px;
+  background: url("C:\Users\hp\Desktop\eye-tuwaiq\frontend\src\assets\NoSimilarity.png") center/contain no-repeat;
+  margin-bottom: 20px;
+}
+
+/* عنوان */
+.ad-title {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+/* الوصف */
+.ad-subtitle {
+  color: #d3c6ff;
+  font-size: 16px;
+  max-width: 700px;
+  margin: 0 auto 40px;
+  line-height: 1.8;
+}
+
+/* الأزرار */
+.ad-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.ad-btn-outline {
+  background: transparent;
+  border: 1px solid #6a52ff;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 10px;
+  min-width: 200px;
+  font-family: "Cairo", sans-serif;
+  transition: 0.3s;
+}
+
+.ad-btn-outline:hover {
+  background: #26154a;
+}
+
+.ad-btn-main {
+  background: linear-gradient(90deg, #7b3ffd, #b08cff);
+  border: none;
+  color: #fff;
+  padding: 12px 30px;
+  border-radius: 10px;
+  min-width: 250px;
+  font-weight: 600;
+  font-family: "Cairo", sans-serif;
+  transition: 0.3s;
+}
+
+.ad-btn-main:hover {
+  opacity: 0.85;
+}

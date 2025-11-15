@@ -1,0 +1,121 @@
+/* خلفية الصفحة */
+.ar-container {
+  min-height: 100vh;
+  background: #000;
+  color: white;
+  padding: 40px 20px;
+  font-family: "Cairo", sans-serif;
+}
+
+/* هيدر بصري */
+.ar-hero {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.ar-hero-image {
+  width: 500px;
+  height: 260px;
+  margin: 0 auto 20px;
+  background: url("../assets/anaicon.png") center/contain no-repeat;
+}
+
+.ar-hero-title {
+  font-size: 30px;
+  font-weight: 700;
+  width: 70%;
+  margin: auto;
+  line-height: 1.6;
+}
+
+/* بطاقة القسم */
+.ar-section {
+  background: #0d021a;
+  padding: 25px;
+  border-radius: 15px;
+  margin: 25px auto;
+  max-width: 900px;
+}
+
+.ar-section-title {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+/* التاقات */
+.ar-tags {
+  display: flex;
+  gap: 15px;
+}
+
+.ar-tag {
+  padding: 10px 20px;
+  background: #15052e;
+  border-radius: 10px;
+  border: 1px solid #351b63;
+  font-size: 14px;
+}
+
+/* الصناديق */
+.ar-box,
+.ar-big-box {
+  background: #0d021a;
+  padding: 30px;
+  border-radius: 15px;
+  max-width: 900px;
+  margin: 20px auto;
+  border: 1px solid #221339;
+}
+
+.ar-box-title,
+.ar-big-title {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.ar-box-text {
+  color: #d8d0ec;
+  line-height: 1.8;
+}
+
+/* قائمة الاقتراحات */
+.ar-list {
+  background: #140624;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.ar-list-item {
+  padding: 14px 18px;
+  border-bottom: 1px solid #2c1948;
+}
+
+.ar-list-item:last-child {
+  border-bottom: none;
+}
+
+/* روابط خارجية */
+.ar-ext-list {
+  margin-top: 20px;
+}
+
+.ar-ext-item {
+  padding: 16px 0;
+  border-bottom: 1px solid #2c1948;
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+}
+
+.ar-ext-num {
+  background: #4b257c;
+  padding: 4px 12px;
+  border-radius: 50px;
+}
+
+.ar-ext-note {
+  margin-top: 20px;
+  color: #b9a7d7;
+  font-size: 14px;
+  line-height: 1.8;
+}

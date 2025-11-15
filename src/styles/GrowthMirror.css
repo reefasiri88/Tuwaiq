@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700&display=swap');
+
+.growthmirror-page {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #3a0076 0%, #0b0018 90%);
+  color: #fff;
+  font-family: 'Cairo', sans-serif;
+  text-align: center;
+  padding-bottom: 100px;
+}
+
+/* ======= العنوان ======= */
+.growthmirror-hero {
+  padding-top: 100px;
+  padding-bottom: 60px;
+}
+
+.growthmirror-tag {
+  display: inline-block;
+  background: rgba(156, 100, 255, 0.15);
+  border: 1px solid rgba(180, 120, 255, 0.4);
+  padding: 6px 18px;
+  border-radius: 30px;
+  color: #d1baff;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.growthmirror-title {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #fff;
+  text-shadow: 0 0 20px rgba(180, 100, 255, 0.4);
+}
+
+.growthmirror-desc {
+  color: #d3baff;
+  font-size: 18px;
+  max-width: 550px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* ======= البطاقات ======= */
+.growthmirror-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 24px;
+  width: 85%;
+  margin: 0 auto;
+}
+
+.growthmirror-card {
+  background: linear-gradient(to bottom right, rgba(30, 0, 70, 0.7), rgba(10, 0, 30, 0.7));
+  border: 1px solid rgba(160, 100, 255, 0.3);
+  border-radius: 16px;
+  padding: 25px 20px;
+  text-align: center;
+  box-shadow: 0 0 25px rgba(130, 80, 255, 0.15);
+  transition: all 0.3s ease;
+  backdrop-filter: blur(8px);
+}
+
+.growthmirror-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 40px rgba(170, 110, 255, 0.35);
+  border-color: rgba(180, 140, 255, 0.5);
+}
+
+.growthmirror-card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #f5e9ff;
+}
+
+.growthmirror-card .value {
+  font-size: 26px;
+  font-weight: 700;
+  color: #b68cff;
+  margin-bottom: 8px;
+}
+
+.growthmirror-card .desc {
+  font-size: 15px;
+  color: #c8b8ff;
+  line-height: 1.6;
+}

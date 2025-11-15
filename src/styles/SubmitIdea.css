@@ -1,0 +1,223 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Cairo", sans-serif;
+  background: linear-gradient(180deg, #0a021b 0%, #1b0d36 100%);
+  color: #fff;
+  direction: rtl;
+}
+
+.submit-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px 120px;
+}
+
+.submit-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.submit-header h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #fff;
+}
+
+/* الفورم*/
+.submit-form {
+  background: rgba(20, 10, 40, 0.9);
+  font-family: "Cairo", sans-serif;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(164, 126, 252, 0.15);
+  width: 90%;
+  max-width: 850px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* صفين */
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+
+label {
+  font-size: 15px;
+  margin-bottom: 6px;
+  color: #e3d9ff;
+}
+
+input,
+textarea {
+  background: #120a26;
+  border: 1px solid #2e1a53;
+  border-radius: 20px;
+  padding: 12px 16px;
+  color: #fff;
+  font-size: 14px;
+  font-family: "Cairo", sans-serif;
+  outline: none;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #a47efc;
+  box-shadow: 0 0 10px rgba(164, 126, 252, 0.4);
+}
+
+textarea {
+  resize: none;
+}
+
+/* قسم الأعضاء */
+.member-section {
+  margin-top: 25px;
+}
+
+.member-section h3 {
+  color: #a47efc;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+/* ريوفه هنا بوتون اضافة الاعضاء*/
+.add-member-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: #a47efc;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  font-size: 15px;
+  font-family: "Cairo", sans-serif;
+  transition: all 0.3s ease;
+}
+
+.add-member-btn span {
+  font-size: 20px;
+  margin-left: 5px;
+}
+
+.add-member-btn:hover {
+  color: #c5a8ff;
+  transform: scale(1.03);
+}
+
+/* ريوفه هنا بوتون الارسال*/
+.submit-btn {
+  background: linear-gradient(90deg, #7a3efc, #a47efc);
+  border: none;
+  color: white;
+  border-radius: 25px;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: "Cairo", sans-serif;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(90deg, #8f5bff, #b68bff);
+}
+.submit-page {
+  padding: 80px 20px 100px;
+  background: linear-gradient(180deg, #0a021b 0%, #1b0d36 100%);
+  color: #fff;
+  min-height: 100vh;
+}
+
+.submit-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.submit-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.submit-header .highlight {
+  color: #a47efc;
+}
+
+.submit-header p {
+  color: #d2c6f7;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+/* ريوفه هنا بوتون تسجيل الفكرة*/
+.glow {
+  position: relative;
+  box-shadow: 0 0 25px rgba(164, 126, 252, 0.7);
+  transition: all 0.3s ease-in-out;
+}
+
+.glow:hover {
+  box-shadow: 0 0 35px rgba(180, 150, 255, 1);
+}
+
+/* ريوفه هنا حذف العضو*/
+.remove-member-btn {
+  background: transparent;
+  border: none;
+  color: #ff6b6b;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: "Cairo", sans-serif; 
+  margin-top: 10px;
+  align-self: flex-end;
+}
+
+.remove-member-btn:hover {
+  color: #ff8585;
+  transform: scale(1.05);
+}
+
+/* توحيد التصميم مع الدروب ليست */
+select {
+  background: #120a26;
+  border: 1px solid #2e1a53;
+  font-family: "Cairo", sans-serif;
+  border-radius: 20px;
+  padding: 12px 16px;
+  color: #fff;
+  font-size: 14px;
+  outline: none;
+  width: 100%;
+  appearance: none; /* يخفي ستايل المتصفح */
+  cursor: pointer;
+}
+
+select:focus {
+  border-color: #a47efc;
+  box-shadow: 0 0 10px rgba(164, 126, 252, 0.4);
+}
+
+/* arrow select */
+select {
+  background-image: url("data:image/svg+xml;utf8,<svg fill='white' height='20' viewBox='0 0 24 24' width='20' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: left 12px center;
+  background-size: 16px;
+}

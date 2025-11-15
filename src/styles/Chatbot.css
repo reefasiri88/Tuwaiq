@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: "Cairo", sans-serif;
+}
+
+.chatbot-page {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  background: (circle at bottom, #250446 0%, #140220 90%);
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.chatbot-overlay {
+  background: url('C:\Users\hp\Desktop\eye-tuwaiq\frontend\src\assets\Chaback.png')
+    center/cover no-repeat;
+  position: absolute;
+  inset: 0;
+  opacity: 0.35;
+  z-index: 0;
+}
+
+.chatbot-container {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #fff;
+}
+
+.chatbot-title {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  text-shadow: 15px rgb(255, 255, 255);
+}
+
+.chatbot-subtitle {
+  font-size: 20px;
+  color: #faf9fb;
+  margin-bottom: 35px;
+}
+
+.chatbot-box {
+  background: rgba(41, 10, 73, 0.85);
+  border-radius: 10px;
+  
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  width: 490px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-display {
+  height: 50px;
+  overflow-y: auto;
+  text-align: right;
+  color: #ffffff;
+  padding-right: 10px;
+  margin-bottom: 15px;
+}
+
+.msg {
+  background: rgb(255, 255, 255);
+  border-radius: 10px;
+  padding: 8px 12px;
+  margin: 3px 0;
+  display: inline-block;
+  color: #eae0ff;
+}
+
+.chat-input {
+  display: flex;
+  align-items: center;
+  background: #0f001f;
+  border-radius: 10px;
+  padding: 6px 10px;
+  margin-bottom: 1px;
+}
+
+.chat-input input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 15px;
+  text-align: right;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 1px;
+}
+
+.icon-btn {
+  background: none;
+  color: #faf9fa;
+  border: 10px;
+  font-size: 20px;
+  cursor: pointer;
+  filter: drop-shadow( 5px rgba(38, 9, 53, 0.6));
+  transition: 0.2s;
+}
+
+.icon-btn:hover {
+  transform: scale(1.1);
+}
+
+.icon-btn.send {
+  color: #faf9fa;
+}
+
+
+
+

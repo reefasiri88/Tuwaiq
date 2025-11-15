@@ -1,0 +1,176 @@
+/* =============================
+   إعدادات أساسية
+============================= */
+.integration-page {
+  background: #070014;
+  color: #fff;
+  font-family: "Cairo", sans-serif;
+  overflow-x: hidden;
+}
+
+/* =============================
+   Hero Section
+============================= */
+.integration-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 120px 8%;
+  min-height: 85vh;
+  overflow: hidden;
+}
+
+/* خلفية الشبكة البنفسجية */
+.integration-hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at top, rgba(124, 63, 255, 0.3), transparent 70%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(140, 94, 255, 0.06) 0px,
+      rgba(140, 94, 255, 0.06) 1px,
+      transparent 1px,
+      transparent 40px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(140, 94, 255, 0.06) 0px,
+      rgba(140, 94, 255, 0.06) 1px,
+      transparent 1px,
+      transparent 40px
+    );
+  background-color: #070014;
+  z-index: 0;
+}
+
+.hero-left,
+.hero-right {
+  position: relative;
+  z-index: 2;
+}
+
+/* ===== دائرة الأيقونات ===== */
+.hero-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle {
+  position: relative;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.03);
+  box-shadow: 0 0 80px rgba(163, 126, 252, 0.25);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  animation: pulse 6s infinite ease-in-out;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 80px rgba(163, 126, 252, 0.25);
+  }
+  50% {
+    transform: scale(1.03);
+    box-shadow: 0 0 120px rgba(163, 126, 252, 0.4);
+  }
+}
+
+.circle img {
+  width: 45px;
+  height: 45px;
+  transition: transform 0.3s ease;
+  filter: drop-shadow(0 0 10px rgba(163, 126, 252, 0.4));
+}
+
+.circle img:hover {
+  transform: scale(1.15);
+}
+
+/* ===== نص العنوان ===== */
+.hero-right {
+  flex: 1;
+  text-align: right;
+  padding-right: 5%;
+}
+
+.hero-right h1 {
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+
+.hero-right span {
+  color: #b184ff;
+}
+
+.hero-right p {
+  color: #b7a8d9;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 520px;
+}
+
+/* =============================
+   Tools Section
+============================= */
+.tools-section {
+  padding: 80px 8%;
+  background: linear-gradient(to bottom, #070014, #0a001a);
+}
+
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.tool-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(164, 126, 252, 0.15);
+  border-radius: 16px;
+  padding: 30px 25px;
+  text-align: center;
+  transition: 0.3s ease;
+  box-shadow: 0 0 0 rgba(164, 126, 252, 0);
+}
+
+.tool-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(164, 126, 252, 0.3);
+  border-color: rgba(164, 126, 252, 0.35);
+}
+
+.tool-card img {
+  width: 42px;
+  margin-bottom: 15px;
+  filter: drop-shadow(0 0 10px rgba(163, 126, 252, 0.3));
+}
+
+.tool-card h3 {
+  color: #fff;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.tool-card p {
+  color: #b8a6e6;
+  font-size: 14px;
+  line-height: 1.6;
+}

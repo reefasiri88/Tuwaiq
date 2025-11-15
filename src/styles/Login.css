@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Cairo", sans-serif;
+  background-color: #0a021b;
+  color: #fff;
+  overflow-y: auto;
+}
+
+/* توزيع الصفحة */
+.login-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* الصورة */
+.login-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* الفورم */
+.login-form {
+  flex: 1;
+  background: rgba(20, 10, 40, 0.9);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px 60px;
+  box-shadow: 0 0 30px rgba(164, 126, 252, 0.3);
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.login-header h2 {
+  color: #fff;
+  font-size: 26px;
+}
+
+.login-header span {
+  color: #a47efc;
+}
+
+.login-header p {
+  color: #aaa;
+  font-size: 15px;
+}
+
+.login-form form {
+  width: 80%;
+  max-width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form label {
+  font-size: 15px;
+  color: #ccc;
+  margin-bottom: 5px;
+  text-align: right;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: none;
+  background: #1c1430;
+  color: #fff;
+  font-size: 14px;
+  text-align: right;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #7a3efc, #a47efc);
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.login-form button:hover {
+  background: linear-gradient(90deg, #8f5bff, #b68bff);
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.login-footer {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.login-footer a {
+  color: #a47efc;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.login-footer a:hover {
+  text-decoration: underline;
+}
+
+.login-footer p {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.login-footer p a {
+  color: #a47efc;
+  font-weight: 600;
+}
+
+/* للجوال */
+@media (max-width: 900px) {
+  .login-container {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .login-image {
+    width: 100%;
+    height: 250px;
+  }
+
+  .login-form {
+    width: 100%;
+    padding: 30px 20px;
+  }
+}

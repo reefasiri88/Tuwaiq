@@ -1,0 +1,141 @@
+.pm-container {
+  min-height: 100vh;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  font-family: "Cairo", sans-serif;
+  color: #fff;
+}
+
+/* البطاقة */
+.pm-card {
+  width: 90%;
+  max-width: 900px;
+  background: #0a021b;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(150, 90, 255, 0.2);
+}
+
+/* الصورة */
+.pm-header-image {
+  width: 100%;
+  height: 250px;
+  background: url(C:\Users\hp\Desktop\eye-tuwaiq\frontend\src\assets\PartialMatch.png) center/contain no-repeat;
+  margin-bottom: 20px;
+}
+
+/* عنوان */
+.pm-title {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+/* الوصف */
+.pm-subtitle {
+  color: #d3c6ff;
+  font-size: 15px;
+  max-width: 650px;
+  margin: 0 auto 40px;
+}
+
+/* الأعمدة الثلاث */
+.pm-stats {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.pm-stat {
+  background: #12082a;
+  padding: 25px;
+  flex: 1;
+  border-radius: 16px;
+  text-align: center;
+  border: 1px solid #26154a;
+}
+
+/* الأيقونات */
+.pm-icon {
+  width: 55px;
+  height: 55px;
+  margin: auto;
+  background-size: cover;
+  margin-bottom: 15px;
+}
+
+.pm-icon.idea {
+  background-image: url("C:\Users\hp\Desktop\eye-tuwaiq\frontend\src\assets\texticom.png");
+}
+
+.pm-icon.rate {
+  background-image: url("C:\Users\hp\Desktop\eye-tuwaiq\frontend\src\assets\simicon.png");
+}
+
+.pm-icon.name {
+  background-image: url("C:\Users\hp\Desktop\eye-tuwaiq\frontend\src\assets\lamp.png");
+}
+
+/* النصوص داخل المربعات */
+.pm-desc {
+  font-size: 13px;
+  color: #cfc7ff;
+  line-height: 1.6;
+}
+
+.pm-value {
+  font-size: 22px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+/* الأزرار */
+.pm-buttons {
+  display: flex;
+  justify-content: center;
+  font-family: "Cairo", sans-serif;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.pm-btn-outline {
+  background: transparent;
+  border: 1px solid #6a52ff;
+  color: #fff;
+  font-family: "Cairo", sans-serif;
+  padding: 12px 25px;
+  border-radius: 10px;
+  min-width: 180px;
+  transition: 0.3s;
+}
+
+.pm-btn-outline:hover {
+  background: #26154a;
+}
+
+.pm-btn-main {
+  background: linear-gradient(90deg, #7b3ffd, #b08cff);
+  border: none;
+  color: #fff;
+  padding: 12px 30px;
+  border-radius: 10px;
+  min-width: 220px;
+  font-weight: 600;
+  font-family: "Cairo", sans-serif;
+  transition: 0.3s;
+}
+
+.pm-btn-main:hover {
+  opacity: 0.85;
+}
+
+/* ملاحظة */
+.pm-note {
+  font-size: 13px;
+  color: #aaa2d6;
+  margin-top: 10px;
+}

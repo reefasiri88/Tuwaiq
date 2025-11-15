@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/Tuwaiq/static/css/main.512cd018.css",
+    "main.js": "/Tuwaiq/static/js/main.d4a168a3.js",
+    "static/js/453.d7446e4a.chunk.js": "/Tuwaiq/static/js/453.d7446e4a.chunk.js",
+    "static/media/NoSimilarity.png": "/Tuwaiq/static/media/NoSimilarity.820fd6e96611b689874f.png",
+    "static/media/tuwaq-bg.png": "/Tuwaiq/static/media/tuwaq-bg.a61e0c3448a4d61b75f2.png",
+    "static/media/Chaback.png": "/Tuwaiq/static/media/Chaback.a90bb60ae27a7555a43f.png",
+    "static/media/retaj.png": "/Tuwaiq/static/media/retaj.9129c61680fba4dd4ab7.png",
+    "static/media/anaicon.png": "/Tuwaiq/static/media/anaicon.a96ddd9fb3e072ea5b55.png",
+    "static/media/PartialMatch.png": "/Tuwaiq/static/media/PartialMatch.e6dac01b28a46dbf3000.png",
+    "static/media/duplicaticon.png": "/Tuwaiq/static/media/duplicaticon.4741aa23f7c199cdd0d4.png",
+    "static/media/reef.png": "/Tuwaiq/static/media/reef.b3e6085977bb78862ec9.png",
+    "static/media/docicon.png": "/Tuwaiq/static/media/docicon.5d8f59ae954885e032b6.png",
+    "static/media/simicon.png": "/Tuwaiq/static/media/simicon.c8c4bf214050cfb68dc3.png",
+    "static/media/lamp.png": "/Tuwaiq/static/media/lamp.3b86e00bbd1345264f32.png",
+    "static/media/texticom.png": "/Tuwaiq/static/media/texticom.d4ae7bed10aa7fbccafe.png",
+    "static/media/ala.png": "/Tuwaiq/static/media/ala.c8eecfe9c078e7c72dbf.png",
+    "static/media/linkicon.png": "/Tuwaiq/static/media/linkicon.6965ff974943501b7da0.png",
+    "static/media/Discord.svg": "/Tuwaiq/static/media/Discord.96dc48e160cba48ae5c4aeea841e3126.svg",
+    "static/media/Dribbble.svg": "/Tuwaiq/static/media/Dribbble.09c95eb6af01c7e0228be5b8a24a5f05.svg",
+    "static/media/Figma.svg": "/Tuwaiq/static/media/Figma.c754b36d6eece04bd477097454017181.svg",
+    "index.html": "/Tuwaiq/index.html",
+    "static/media/Grid.svg": "/Tuwaiq/static/media/Grid.a30f6b63939d0d5332b7.svg",
+    "main.512cd018.css.map": "/Tuwaiq/static/css/main.512cd018.css.map",
+    "main.d4a168a3.js.map": "/Tuwaiq/static/js/main.d4a168a3.js.map",
+    "453.d7446e4a.chunk.js.map": "/Tuwaiq/static/js/453.d7446e4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.512cd018.css",
+    "static/js/main.d4a168a3.js"
+  ]
+}
